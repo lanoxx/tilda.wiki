@@ -1,5 +1,10 @@
 Welcome to the tilda wiki! Feel free to edit and update this wiki with tip or documentation on how to use tilda.
 
+# Releases
+
+## 2014-09-22 Tilda 1.1.13 released
+**Tilda 1.1.13** was released on September 22, 2014. This will most likely be the last release of the tilda 1.1 series. The next release will be **Tilda 1.2** which I plan to release before the Debian testing freeze in a few weeks. If you have any urgent wishes or pull requests then please create an issue soon.
+
 # Known issues
 Tilda requires the window manager to enable workarounds you can do this by opening the `dconf-editor` and deactivating the `disable-workarounds` flag under `org.gnome.desktop.preferences`.
 
