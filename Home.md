@@ -1,4 +1,21 @@
-Welcome to the tilda wiki! Feel free to edit and update this wiki with tip or documentation on how to use tilda.
+Welcome to the Tilda wiki! Feel free to edit and update this wiki with tip or documentation on how to use Tilda.
+
+# Updates
+There have been a bunch of new features and option in Tilda recently so I will document a few changes here:
+
+ * There is a new feature that focuses the Tilda window when the hotkey is pressed and the window is currently not focused. So instead of hiding it, the window just gains focus. Of course that means that if you want to hide the window you must press the hotkey twice if the window is not focused. As this is a break with the behavior of the previous version an option was added. Starting with commit [f498909fd2e21cd553212c487f20e617bb2494a6](https://github.com/lanoxx/tilda/commit/f498909fd2e21cd553212c487f20e617bb2494a6) you can choose between the behavior pressing the hotkey and Tilda is not focused to either focus or hide the window.
+
+ * Tilda now inherits its working directory from the previous tab when a new tab is opened. Before it would always open the shell in the default directory. As this is also a break with previous behavior there exists a configuration option named: `inherit_working_dir` which you can set to false in the configuration file should you desire the old behavior.
+
+ * There is now a new option to hide the tab bar and border when multiple tabs are open. The option can be found as a new entry in the tab position drop down.
+ * Another noteworthy change is that its now possible to enable unlimited scroll back. This feature has already been supported by other terminals for a while and now its also available in Tilda.
+ * Some notes for other developers:
+  * I am now compiling the UI file directly into the Tilda binary, this should make it easier to build and test tilda without installing it somewhere: [0b1944b731ca7f5218b50915c1fa110595352a86](https://github.com/lanoxx/tilda/commit/0b1944b731ca7f5218b50915c1fa110595352a86)
+  * I have also made some improvements to the build system and it is now possible to make an out of tree build. This should help keeping the source directory clean: [d26e99c6185c476e251d05895e60dc656f50930c](https://github.com/lanoxx/tilda/commit/d26e99c6185c476e251d05895e60dc656f50930c)
+
+## Contributions
+
+I would like to thank everyone for contributing the numerous patches, pull-requests, suggestions and for reporting bugs in the issue list.
 
 # Releases
 
