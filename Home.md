@@ -63,3 +63,12 @@ A more thorough example is this one:
         #background-color: rgba(0, 0, 0, 0.85);
         background-color: #181818;
     }
+
+# Dynamically updated tab titles
+Tilda can dynamically update the title of the current tab if this option is set in the `Dynamically-set title` option. This option relies on the shell (e.g. bash, zsh, etc.) sending the title to the terminal via special control sequences. So whether or not a tab title updates itself does not only depend on how Tilda is configured, but also on whether your shell is sending the correct update commands.
+
+For example if you want your shell to update the title with the current directory whenever you change the current directory you must have this configured in your shell.
+
+For bash you can put the following into your `.bashrc`:
+
+    PROMPT_COMMAND='echo -ne "\033]2;${PWD/#${HOME}/\~}\007"'
