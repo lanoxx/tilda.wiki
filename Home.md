@@ -1,4 +1,4 @@
-Welcome to the Tilda wiki! Feel free to edit and update this wiki with tip or documentation on how to use Tilda.
+Welcome to the Tilda wiki! Feel free to edit and update this wiki with tips or documentation on how to use Tilda.
 
 # Updates
 There have been a bunch of new features and option in Tilda recently so I will document a few changes here:
