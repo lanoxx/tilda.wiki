@@ -2,6 +2,61 @@
 
 *For a complete list of changes please look into the changelog*
 
+## 2015-11-17 Tilda 1.3.0 released
+
+**Tilda 1.3.0** was released on November 17, 2015 and includes many bug fixes, improvements and new features. Below is a list of the most important changes and their respective authors.
+
+**Many thanks to everyone who contributed**.
+
+* Fixed an issue with transparency in GNOME Shell _(Ingmar Olsson)_
+* Fixed wrong move-tab behaviour _(Andrew Lin)_
+* Allow changing the font size _(Alexander Maznev, Sebastian Geiger)_
+* Fixed an issue that caused the preferences window
+  to be shown below the tilda window _(Sebastian Geiger)_
+* Migrated context menu to GAction API, as a result it will
+  now show the relevant hotkey bound for each menu item _(Sebastian Geiger)_
+* Custom commands are now validated in the wizard _(Sebastian Geiger)_
+* The maximum window size for each monitor is based on the workarea size,
+  instead of the monitor size _(Sebastian Geiger)_
+* Fixed an issue in command validation
+* Added a new option "Use login shell" to start the shell as
+  a login shell _(Sebastian Geiger)_.
+* The UI file was updated to migrate many deprecated widgets to their new replacements _(Sebastian Geiger)_
+* The source now contains some documentation for the multi-monitor feature _(Sebastian Geiger)_
+* Make sure tilda never starts outside the visible monitor area, this could happen on
+  when monitors had different sizes or rotations _(Sebastian Geiger)_
+* Fixed wrong centering on multi-monitor setups _(Thanks to Sivno Toranga-San)_
+* Tilda Wizard now uses the correct icon _(Sebastian Geiger)_
+* The fullscreen setting is now persistent _(Sivno Toranga-San)_
+* Added an AppData file for Tilda _(Alexander Maznev)_
+* Tilda will now show an error message when it starts if there was a problem reading the config file _(Sebastian Geiger)_
+* There is now a keybinding to toggle the transparency _(Alexander Maznev)_
+* There is now an option for cursor shape and color _(Alexander Maznev)_
+* The window title is now set to the current tab title, this is useful when tilda is configured
+  to show up in the task list _(Sebastian Geiger)_
+* Fixed a bug with the scrollback limit, infinite scrollback should now correctly work _(Alexander Maznev)_
+* The default scrollback length is now 5000 lines _(Sebastian Geiger)_
+* Fixed an issue that prevented the configuration file to be written back to disk correctly.
+  As a result the file could sometimes be empty _(Sebastian Geiger)_
+* Fixed an issue with the copy and paste hotkeys when the scrollbar was configured
+  to be on the left _(Sebastian Geiger)_
+* Avoid an error when the wizard was opened multiple times, now
+  the already open window is focused _(Sebastian Geiger)_
+* Tilda can now be configured as a desktop window _(EWMH Hint)_ _(Paul G)_
+* There is now a search widget that can be shown with CTRL+SHIFT+F and
+  hidden with Esc _(Alexander Maznev and Sebastian Geiger)_
+* Support for the new VTE 2.91 API version was added and is enabled by default,
+  it is still possible to use the old 2.90 API by specifying '--disable-vte-2.91'
+  at configure time _(Alexander Maznev)_
+* Fixed an issue with the autohide option by preventing repetitive pulls within 150ms _(Furkan Mustafa)_
+* The hide animation has been reworked and no longer resizes the tilda window when
+  hiding it. Additionally some issues with different window managers were fixed. _(Lean Rada and Sebastian Geiger)_
+* The monitor chooser in the wizard now uses the monitor names instead of the monitor number _(Sivno Toranga-San)_
+* The prevtab and nexttab keybindings have been swapped in the wizard to make them more intuitive
+  _(Sebastian Geiger)_
+* There have also been several other fixes, code cleanups and changes to the build system, which should
+  improve the overall stability and usability of tilda _(Sebastian Geiger and others)_
+
 ## 2015-06-28 Tilda 1.2.4 released
 **Tilda 1.2.4** was released on June 28, 2015 and fixed a regression introduced in the last release, that caused the copy/paste hotkeys to stop working after a tab was moved.
 
