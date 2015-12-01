@@ -21,43 +21,44 @@ I would like to thank everyone for contributing the numerous patches, pull-reque
 Tilda requires the window manager to enable workarounds you can do this by opening the `dconf-editor` and deactivating the `disable-workarounds` flag under `org.gnome.desktop.preferences`.
 
 ## Border Issues
+
 Several users have reported issues with the border if there is more than one tab open. Other users have reported that they cannot distinguish the active tab from the other tabs. These issues are related to the theme that is used for GTK+ and the environment in which tilda is executed. For example if Gnome's Adwaita theme is used then these issues do not exist.
 
-It is not possible to define a setting in tilda which overrides the notebook border or tab style, because it will have different effects depending on which theme is in use. To solve any theme related issues there are two options, either use the Gnome default theme, or place a `style.css` file in `~/.config/tilda/style.css` and overwrite any style you like.
+It is not possible to hard code a set of styles into tilda which override the notebook border or tab style, because it this will have different effects depending on which theme is in use. To solve any theme related issues there are two options, either use the Gnome default theme, or place a file named `style.css` in `~/.config/tilda/style.css` and overwrite any style you like.
 
-Here are some examples:
+The following example should provide some simple rules to get you started:
 
-To adjust the padding of the tabs (GtkNotebook) use this:
-
-    .notebook {
-        padding: 0px;
-    }
-
-A more thorough example is this one:
-
-    GtkWindow#Main {
-        #background-color: rgba(0, 0, 0, 0);
-        background-color: #000000;
-    }
-
+    /* #Main is the Tilda window. */
     GtkWindow#Main .notebook {
         padding: 0px;
     }
 
-    GtkWindow#Main .notebook tab GtkLabel {
-        padding-left: 15px;
-        padding-right: 15px;
-        color: #505050;
+     GtkWindow#Main .notebook tab {
+        padding: 5px;
     }
- 
-    GtkWindow#Main .notebook tab {
-        background-color: #101010;
+
+    /* The following rules affect both the tilda window and the wizard.
+     * Note that GtkLabel has a transparent background by default, to style the
+     * background for a tab, the style must be applied to the tab and tab:active
+     * selectors.
+     */
+    .notebook tab GtkLabel {
+         padding-left: 15px;
+         padding-right: 15px;
+         color: #C5C5C5;       /* text color of non-active tabs */
     }
- 
-    GtkWindow#Main .notebook tab:active {
-        #background-color: rgba(0, 0, 0, 0.85);
-        background-color: #181818;
-    }
+
+    .notebook tab {
+        background-color: #303030; /* background color of non-active tabs */
+    }   
+
+    .notebook tab:active {
+        background-color: #D0F0A0;  /* background color of active tabs */
+    }   
+
+    .notebook tab GtkLabel.active-page {
+        color: #000;                /* text-color of active tabs */
+    }   
 
 # Dynamically updated tab titles
 Tilda can dynamically update the title of the current tab if this option is set in the `Dynamically-set title` option. This option relies on the shell (e.g. bash, zsh, etc.) sending the title to the terminal via special control sequences. So whether or not a tab title updates itself does not only depend on how Tilda is configured, but also on whether your shell is sending the correct update commands.
