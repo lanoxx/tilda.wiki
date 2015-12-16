@@ -2,6 +2,21 @@
 
 *For a complete list of changes please look into the changelog*
 
+## 2015-12-16 Tilda 1.3.1 released
+
+**Tilda 1.3.1** was released on December 16, 2015 and includes only a few bug fixes, this is a stable update so it does not include new features.
+
+**Many thanks to everyone who contributed**.
+
+* Despite the claim that the transparency was fixed for GNOME Shell
+  there was a regression that broke it again. With this version
+  it should finally be fixed (again).
+* Images in the appdata file and Readme.md have been updated.
+* Fixed an issue that would the background transparancy to be
+  reset on a color palette change (Sergey Zolotarev).
+
+
+
 ## 2015-11-17 Tilda 1.3.0 released
 
 **Tilda 1.3.0** was released on November 17, 2015 and includes many bug fixes, improvements and new features. Below is a list of the most important changes and their respective authors.
