@@ -2,9 +2,11 @@
 
 *For a complete list of changes please look into the changelog*
 
-## 2017-02-03 Tilda 1.4.0 released
+## 2018-02-08 Tilda 1.4.1 released
 
-version 1.4.0 (2018-02-03):
+*  Updated language files (Sebastian Geiger)
+
+## 2017-02-03 Tilda 1.4.0 released
 
  * Fixes a problem with close-tab action in the context menu (Alexander Maznev)
  * The default word matching expression now matches IPv6 addresses (Srđan Panić)
