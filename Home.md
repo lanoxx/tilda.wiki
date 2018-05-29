@@ -26,39 +26,7 @@ Several users have reported issues with the border if there is more than one tab
 
 It is not possible to hard code a set of styles into tilda which override the notebook border or tab style, because it this will have different effects depending on which theme is in use. To solve any theme related issues there are two options, either use the Gnome default theme, or place a file named `style.css` in `~/.config/tilda/style.css` and overwrite any style you like.
 
-The following example should provide some simple rules to get you started:
-
-    /* #Main is the Tilda window. */
-    GtkWindow#Main .notebook {
-        padding: 0px;
-    }
-
-     GtkWindow#Main .notebook tab {
-        padding: 5px;
-    }
-
-    /* The following rules affect both the tilda window and the wizard.
-     * Note that GtkLabel has a transparent background by default, to style the
-     * background for a tab, the style must be applied to the tab and tab:active
-     * selectors.
-     */
-    .notebook tab GtkLabel {
-         padding-left: 15px;
-         padding-right: 15px;
-         color: #C5C5C5;       /* text color of non-active tabs */
-    }
-
-    .notebook tab {
-        background-color: #303030; /* background color of non-active tabs */
-    }   
-
-    .notebook tab:active {
-        background-color: #D0F0A0;  /* background color of active tabs */
-    }   
-
-    .notebook tab GtkLabel.active-page {
-        color: #000;                /* text-color of active tabs */
-    }   
+If you have problems with the default style or if you would like to customize the appearance of tilda then please take a look at the [Styling](../styling) page.
 
 # Dynamically updated tab titles
 Tilda can dynamically update the title of the current tab if this option is set in the `Dynamically-set title` option. This option relies on the shell (e.g. bash, zsh, etc.) sending the title to the terminal via special control sequences. So whether or not a tab title updates itself does not only depend on how Tilda is configured, but also on whether your shell is sending the correct update commands.
