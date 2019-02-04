@@ -26,7 +26,7 @@ Several users have reported issues with the border if there is more than one tab
 
 It is not possible to hard code a set of styles into tilda which override the notebook border or tab style, because it this will have different effects depending on which theme is in use. To solve any theme related issues there are two options, either use the Gnome default theme, or place a file named `style.css` in `~/.config/tilda/style.css` and overwrite any style you like.
 
-If you have problems with the default style or if you would like to customize the appearance of tilda then please take a look at the [Styling](../styling) page.
+If you have problems with the default style or if you would like to customize the appearance of tilda then please take a look at the [Styling](../Styling) page.
 
 # Dynamically updated tab titles
 Tilda can dynamically update the title of the current tab if this option is set in the `Dynamically-set title` option. This option relies on the shell (e.g. bash, zsh, etc.) sending the title to the terminal via special control sequences. So whether or not a tab title updates itself does not only depend on how Tilda is configured, but also on whether your shell is sending the correct update commands.
