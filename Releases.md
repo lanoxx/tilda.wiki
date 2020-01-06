@@ -2,6 +2,38 @@
 
 *For a complete list of changes please look into the changelog*
 
+## 2020-01-06 Tilda 1.5~alpha
+
+**(this is work in progress for the 1.5.0 release of tilda)**
+
+* Search is now backwards by default (Sebastian Geiger).
+* Tilda now handles monitor changes and adjusts its size automatically. This is useful in cases
+  when a notebook is connected to an external monitor (Sebastian Geiger).
+* Tilda now stores the relative sizes of the window in percent rather then the
+  absolute values in pixels (Sebastian Geiger).
+* When using the block cursor, the background color of the cursor is now correctly applied (Brian Hsu).
+* Fixed issue in transparency. Fixes #269 (Sebastian Geiger).
+* Fixed a resize issue in fullscreen mode. Fixes #306 (Sebastian Geiger).
+* Tilda now uses asynchronous command spawning. A new option supports changing the default
+  timeout when spawning a command (default is 3 seconds) (Sebastian Geiger).
+* Tooltips now display full tab title (Tom Briden).
+* Tilda now uses xdg-open to open web links rather then x-www-browser (lucasbru).
+* In non-X11 environments such as Wayland tilda will now always use
+  the X11 backend (Roman Hoellen).
+* Exclamation mark '!' is now supported by the HTTP regex for detecting web links.
+
+### Developer changes in Tilda 1.5~alpha
+
+* Tilda now uses structured logging. In debug mode tilda will automatically output
+  all debug messages. In non-debug mode, debug messages can still be output by
+  exporting G_MESSAGES_DEBUG=tilda (Sebastian Geiger).
+
+### Other changes in Tilda 1.5~alpha
+
+* Removed 'Allow Bold' option (Sebastian Geiger).
+* Removed deprecated antialiasing option (Sebastian Geiger).
+* Dropped support for older VTE versions (Sebastian Geiger).
+
 ## 2018-02-08 Tilda 1.4.1 released
 
 *  Updated language files (Sebastian Geiger)
