@@ -21,7 +21,7 @@
   when switching between tabs. Also the computation of the title is now more consistent between the
   window title, tooltips and the tab title.
 * When loading configuration files tilda follows symlinks. Fixes #327 (Sebastian Geiger).
-* Tilda now uses xdg-open to open web links rather then x-www-browser (lucasbru).
+* Tilda now uses xdg-open to open web links rather than x-www-browser (lucasbru).
 * In non-X11 environments such as Wayland tilda will now always use
   the X11 backend (Roman Hoellen).
 * Exclamation mark '!' is now supported by the HTTP regex for detecting web links.
