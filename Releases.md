@@ -9,7 +9,7 @@
 * Search is now backwards by default (Sebastian Geiger).
 * Tilda now handles monitor changes and adjusts its size automatically. This is useful in cases
   when a notebook is connected to an external monitor (Sebastian Geiger).
-* Tilda now stores the relative sizes of the window in percent rather then the
+* Tilda now stores the relative sizes of the window in percent rather than the
   absolute values in pixels (Sebastian Geiger).
 * When using the block cursor, the background color of the cursor is now correctly applied (Brian Hsu).
 * Fixed issue in transparency. Fixes #269 (Sebastian Geiger).
