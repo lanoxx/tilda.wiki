@@ -19,7 +19,7 @@
 * Various fixes related to the window title. Tooltips now display full tab title (Tom Briden). 
   Fixed missing title on initial window and fixed a problem with setting the title
   when switching between tabs. Also the computation of the title is now more consistent between the
-  window title, tooltips and the tab title.
+  window title, tooltips and the tab title (Sebastian Geiger).
 * When loading configuration files tilda follows symlinks. Fixes #327 (Sebastian Geiger).
 * Tilda now uses xdg-open to open web links rather than x-www-browser (lucasbru).
 * In non-X11 environments such as Wayland tilda will now always use
