@@ -2,7 +2,7 @@
 
 *For a complete list of changes please look into the changelog*
 
-## 2020-01-06 Tilda 1.5~alpha
+## 2020-02-02 Tilda 1.5~rc
 
 **(this is work in progress for the 1.5.0 release of tilda)**
 
@@ -16,7 +16,11 @@
 * Fixed a resize issue in fullscreen mode. Fixes #306 (Sebastian Geiger).
 * Tilda now uses asynchronous command spawning. A new option supports changing the default
   timeout when spawning a command (default is 3 seconds) (Sebastian Geiger).
-* Tooltips now display full tab title (Tom Briden).
+* Various fixes related to the window title. Tooltips now display full tab title (Tom Briden). 
+  Fixed missing title on initial window and fixed a problem with setting the title
+  when switching between tabs. Also the computation of the title is now more consistent between the
+  window title, tooltips and the tab title.
+* When loading configuration files tilda follows symlinks. Fixes #327 (Sebastian Geiger).
 * Tilda now uses xdg-open to open web links rather then x-www-browser (lucasbru).
 * In non-X11 environments such as Wayland tilda will now always use
   the X11 backend (Roman Hoellen).
