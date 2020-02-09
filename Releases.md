@@ -2,15 +2,15 @@
 
 *For a complete list of changes please look into the changelog*
 
-## 2020-02-02 Tilda 1.5~rc
-
-**(this is work in progress for the 1.5.0 release of tilda)**
+## 2020-02-09 Tilda 1.5.0
 
 * Search is now backwards by default (Sebastian Geiger).
 * Tilda now handles monitor changes and adjusts its size automatically. This is useful in cases
   when a notebook is connected to an external monitor (Sebastian Geiger).
 * Tilda now stores the relative sizes of the window in percent rather than the
   absolute values in pixels (Sebastian Geiger).
+* The confirmation dialogs for confirm tab close and prompt on exit are
+  now enabled by default (Sebastian Geiger).
 * When using the block cursor, the background color of the cursor is now correctly applied (Brian Hsu).
 * Fixed issue in transparency. Fixes #269 (Sebastian Geiger).
 * Fixed a resize issue in fullscreen mode. Fixes #306 (Sebastian Geiger).
@@ -32,11 +32,16 @@
   all debug messages. In non-debug mode, debug messages can still be output by
   exporting G_MESSAGES_DEBUG=tilda (Sebastian Geiger).
 
-### Other changes in Tilda 1.5~alpha
+### Other changes in Tilda 1.5.0
 
 * Removed 'Allow Bold' option (Sebastian Geiger).
 * Removed deprecated antialiasing option (Sebastian Geiger).
 * Dropped support for older VTE versions (Sebastian Geiger).
+* Added a check if lock dir exists which avoids a warning when tilda
+	  starts the first time and the lock dir has not been created yet
+	  (Sebastian Geiger).
+* We now correctly free the resources when closing the a terminal tab
+	  (Sebastian Geiger).
 
 ## 2018-02-08 Tilda 1.4.1 released
 
