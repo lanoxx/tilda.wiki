@@ -2,6 +2,42 @@
 
 *For a complete list of changes please look into the changelog*
 
+## 2020-12-24 Tilda 1.5.4
+
+* Fixed an issue that occurs with newer VTE versions which prevents
+custom commands from working correctly. Fixes #435, #436, #440 (Jimun Batty).
+* Fixed an incorrect usage of 32bit data type for X11 time, which
+should be 64bit instead (Sebastian Geiger).
+
+
+## 2020-11-01 Tilda 1.5.3
+
+* Fixed an issue that could cause tilda to crash due to a BadMatch X11
+error in certain situations (such as when using the Marco
+window manager of the Mate Desktop 1.24.1) (Emanuele F.).
+
+## 2020-05-09 Tilda 1.5.2
+
+* Fixed an issue in the URL matching code that caused a VTE warning
+about a missing multiline flag to be emitted at runtime.
+
+## 2020-05-03 Tilda 1.5.1
+
+* Fixed an issue that could cause the tilda window to appear behind
+  panels in fullscreen mode (Sebastian Geiger).
+* Fixed matching of URLs on VTE versions 0.56.1 or later
+  (Sebastian Geiger).
+* Fixed an issue that can cause the close-tab confirmation dialog to
+  appear twice (Sebastian Geiger).
+* Fixed a leak in the signal handling code that caused the
+  "switch-tab" signal handler to be readded every time a tab was
+  opened (Sebastian Geiger).
+* Support matching the '@' character in URLs.
+* Due to a problem in the release process this release was skipped.
+  We tagged the release in git, but forgot to update the changelog
+  and to update the version in the build system. Users should switch
+  directly to 1.5.2.
+
 ## 2020-02-09 Tilda 1.5.0
 
 * Search is now backwards by default (Sebastian Geiger).
