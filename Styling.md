@@ -4,7 +4,7 @@ Tilda supports styling of the Tilda window via CSS.
 
 ## General
 
-Tilda reads a `style.css` file from `${XDG_CONFIG_DIR}/tilda`, for most users this should resolve to: `~/.config/tilda/style.css`.
+Tilda reads a `style.css` file from `${XDG_CONFIG_HOME}/tilda`, for most users this should resolve to: `~/.config/tilda/style.css`.
 
 It is possible to put custom CSS rules into this file to adjust the appearance of the tilda window or the wizard window.
 
