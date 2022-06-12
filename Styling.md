@@ -80,6 +80,6 @@ window#Main notebook tab:checked {
 ```
 
 ## Debugging
-To debug styling in Tilda the `GtkInspector` can be quite useful. It can be opened in normal GTK+ applications with `CTRL+SHIFT+I` or by running the application via `GDK_DEBUG=interactive <some app>`. However, on tilda and other terminal applications such as gnome-terminal using the shortcut does not quite work, because the shortcut is being intercepted by the VTE terminal widget and therefore never reaches the `GtkInspector`. A workaround for this is to right click on the tilda terminal to open the context menu and then press `CTRL+SHIFT+I`, this should open the GtkInspector.
+To debug styling in Tilda the `GtkInspector` can be quite useful. It can be opened in normal GTK+ applications with `CTRL+SHIFT+I` or by running the application via `GTK_DEBUG=interactive <some app>`. However, on tilda and other terminal applications such as gnome-terminal using the shortcut does not quite work, because the shortcut is being intercepted by the VTE terminal widget and therefore never reaches the `GtkInspector`. A workaround for this is to right click on the tilda terminal to open the context menu and then press `CTRL+SHIFT+I`, this should open the GtkInspector.
 
 The GtkInspector may need to be installed first, as not all distributions include it by default. It also needs to be [enabled in GSettings](https://wiki.gnome.org/Projects/GTK%2B/Inspector) or the shortcut will have no effect.
